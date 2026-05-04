@@ -1,0 +1,5 @@
+.qwen/
+.env*
+node_modules/
+.next/
+.backup_projects/
